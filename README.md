@@ -1,1 +1,1 @@
-https://github.com/tpo321/zakrivayuschiy-teg-ad
+https://tpo321.github.io/zakrivayuschiy-teg-ad/
